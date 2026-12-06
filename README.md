@@ -12,12 +12,13 @@
 ## `> whoami`
 
 ```yaml
-name:        Tevin Curtis
-role:        Founder & CEO, CCoE Solutions  |  Cloud Architect
-experience:  14+ years in IT, from sysadmin to Azure cloud architecture
-focus:       [ azure-modernization, zero-trust, infrastructure-as-code, devsecops ]
-mission:     Bring Cloud Center of Excellence discipline to defense and federal systems
-background:  U.S. Navy veteran
+name:       Tevin Curtis
+role:       Founder & CEO, CCoE Solutions
+title:      Cloud Architect
+experience: 14+ years (sysadmin → Azure)
+focus:      [ azure, zero-trust, iac, devsecops ]
+mission:    CCoE discipline for federal systems
+background: U.S. Navy veteran
 ```
 
 ## `> what_i_build`
