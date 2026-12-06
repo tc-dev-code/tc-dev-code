@@ -32,24 +32,28 @@ background: U.S. Navy veteran
 ## `> stack`
 
 <p>
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0b2412?style=for-the-badge&logo=microsoftazure&logoColor=00FF41" alt="Azure">
-  <img src="https://img.shields.io/badge/Terraform-0b2412?style=for-the-badge&logo=terraform&logoColor=00FF41" alt="Terraform">
-  <img src="https://img.shields.io/badge/Kubernetes_(AKS)-0b2412?style=for-the-badge&logo=kubernetes&logoColor=00FF41" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Azure_Pipelines-0b2412?style=for-the-badge&logo=azurepipelines&logoColor=00FF41" alt="Azure Pipelines">
-  <img src="https://img.shields.io/badge/PowerShell-0b2412?style=for-the-badge&logo=powershell&logoColor=00FF41" alt="PowerShell">
-  <img src="https://img.shields.io/badge/Bash-0b2412?style=for-the-badge&logo=gnubash&logoColor=00FF41" alt="Bash">
-  <img src="https://img.shields.io/badge/Ansible-0b2412?style=for-the-badge&logo=ansible&logoColor=00FF41" alt="Ansible">
-  <img src="https://img.shields.io/badge/Entra_ID-0b2412?style=for-the-badge&logo=microsoft&logoColor=00FF41" alt="Microsoft Entra ID">
-  <img src="https://img.shields.io/badge/Windows_Server_%2F_AD-0b2412?style=for-the-badge&logo=windows&logoColor=00FF41" alt="Windows Server and Active Directory">
+  <img src="https://img.shields.io/badge/Cloud-Microsoft_Azure-0b2412?style=for-the-badge&labelColor=000000" alt="Microsoft Azure">
+  <img src="https://img.shields.io/badge/Containers-AKS_%2F_Kubernetes-0b2412?style=for-the-badge&labelColor=000000" alt="AKS / Kubernetes">
+  <img src="https://img.shields.io/badge/IaC-Terraform-0b2412?style=for-the-badge&labelColor=000000" alt="Terraform">
+  <img src="https://img.shields.io/badge/IaC-ARM_Templates-0b2412?style=for-the-badge&labelColor=000000" alt="ARM Templates">
+  <img src="https://img.shields.io/badge/CI%2FCD-Azure_Pipelines-0b2412?style=for-the-badge&labelColor=000000" alt="Azure Pipelines">
+  <img src="https://img.shields.io/badge/Identity-Microsoft_Entra_ID-0b2412?style=for-the-badge&labelColor=000000" alt="Microsoft Entra ID">
+  <img src="https://img.shields.io/badge/Security-Defender_%2B_Sentinel-0b2412?style=for-the-badge&labelColor=000000" alt="Defender + Sentinel">
+  <img src="https://img.shields.io/badge/Automation-PowerShell-0b2412?style=for-the-badge&labelColor=000000" alt="PowerShell">
+  <img src="https://img.shields.io/badge/Automation-Bash-0b2412?style=for-the-badge&labelColor=000000" alt="Bash">
+  <img src="https://img.shields.io/badge/Config-Ansible-0b2412?style=for-the-badge&labelColor=000000" alt="Ansible">
+  <img src="https://img.shields.io/badge/Infra-Windows_Server_%2F_AD-0b2412?style=for-the-badge&labelColor=000000" alt="Windows Server / AD">
 </p>
 
 ## `> certifications`
 
-| | |
-|---|---|
-| 🛡️ ISACA CISM | 🛡️ CompTIA Security+ |
-| ☁️ Microsoft Certified: Azure DevOps Engineer Expert | ☁️ Microsoft Certified: Azure Administrator Associate |
-| 🖥️ MCSE: Core Infrastructure | |
+<p>
+  <img src="https://img.shields.io/badge/ISACA-CISM-0b2412?style=for-the-badge&labelColor=000000" alt="CISM">
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B-0b2412?style=for-the-badge&labelColor=000000" alt="Security+">
+  <img src="https://img.shields.io/badge/Microsoft-Azure_DevOps_Engineer_Expert-0b2412?style=for-the-badge&labelColor=000000" alt="Azure DevOps Engineer Expert">
+  <img src="https://img.shields.io/badge/Microsoft-Azure_Administrator_Associate-0b2412?style=for-the-badge&labelColor=000000" alt="Azure Administrator Associate">
+  <img src="https://img.shields.io/badge/Microsoft-MCSE%3A_Core_Infrastructure-0b2412?style=for-the-badge&labelColor=000000" alt="MCSE: Core Infrastructure">
+</p>
 
 ## `> by_the_numbers`
 
@@ -66,6 +70,6 @@ background: U.S. Navy veteran
 
 ## `> contact`
 
-Federal program, agency or prime looking for a cloud and cyber partner? Email **bd@ccoesolutions.com** or message me on LinkedIn.
+Federal program, agency or prime looking for a cloud and cyber partner? Email **bd@ccoesolutions.com** or message me on [LinkedIn](https://www.linkedin.com/in/tevin-c-088333133/).
 
 <p align="center"><sub><code>// secure by default · automated by design · mission first</code></sub></p>
